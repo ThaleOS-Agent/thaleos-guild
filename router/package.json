@@ -9,7 +9,7 @@
     "dev": "node server.js"
   },
   "dependencies": {
-    "express": "^4.19.2",
+    "express": "^4.22.2",
     "http-proxy-middleware": "^3.0.2",
     "node-fetch": "^3.3.2"
   }
